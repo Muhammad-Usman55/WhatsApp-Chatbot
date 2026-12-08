@@ -1,0 +1,14 @@
+# Local credentials and browser sessions
+.env
+.env.*
+!.env.example
+chrome_profile/
+user_data/
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.DS_Store
